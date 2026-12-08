@@ -4,8 +4,35 @@ Official companion repository for the **Practical Threat Hunting** book series b
 
 The series combines durable threat-hunting methodology with an updateable implementation layer for endpoint, identity, cloud, SaaS, threat-intelligence, adversary-infrastructure, and AI-assisted investigations. The books explain how to reason through a hunt; this repository carries query examples, source notes, figures, errata, and platform-specific material that can change between print revisions.
 
-- Author website: https://grant-halden.author-pages.com
+- Author website: https://granthaldenbooks.com
 - Author contact: granthalden.author@gmail.com
+
+## Start here: a free SOC investigation
+
+**[Work the free pilot: The Beacon That Wasn’t](https://granthaldenbooks.com/labs/the-beacon-that-wasnt/)**
+
+A workstation makes regular outbound connections. Is the timing enough to justify isolation? Work through three evidence releases, record your decisions, and decide when a focused request for help would change the investigation.
+
+- **60–90 minutes**, self-paced. No email signup, book purchase, VM, SIEM, or paid tool required.
+- Thirteen fictional CSV, JSON, and JSONL evidence files, an analyst packet, worksheets, and diagrams.
+- A worked solution to open **after** your final decision. Extract the ZIP and open `START-HERE.html`.
+- Original synthetic training records, with documented schemas and limitations; no real incident or customer data.
+
+### Continue with SOC Investigation Labs
+
+The optional paid lab bundles by **Grant Halden** provide additional evidence-based investigations, workbooks, hints, diagrams, and worked solutions.
+
+| Bundle | Labs | Individual | Team |
+| --- | ---: | ---: | ---: |
+| Starter | 3 | $29 | $99 |
+| Expanded | 6 | $49 | $179 |
+| Complete | 12 | $79 | $299 |
+
+One-time USD prices before applicable tax. Team editions cover up to 10 learners plus one facilitator in one organization. Expanded includes Starter; Complete includes Expanded. Choose one bundle, rather than buying overlapping packages. The free pilot is separate from these paid labs.
+
+**[Compare the labs and choose an edition](https://granthaldenbooks.com/labs/)** — purchases and digital delivery are through Grant Halden’s Gumroad store.
+
+Prefer a short read first? [When a pattern is not a verdict](https://granthaldenbooks.com/field-notes/when-a-pattern-is-not-a-verdict/) explores the reasoning behind the pilot. [Optional field notes by email](https://grant-halden.author-pages.com/mailing-list).
 
 ## Books in the Series
 
