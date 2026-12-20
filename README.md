@@ -18,6 +18,14 @@ A workstation makes regular outbound connections. Is the timing enough to justif
 - A worked solution to open **after** your final decision. Extract the ZIP and open `START-HERE.html`.
 - Original synthetic training records, with documented schemas and limitations; no real incident or customer data.
 
+### Run a 15-minute shift exercise
+
+Two detection runs succeeded. An approved test grant appears in the source log. The alert queue is empty. Would you sign off?
+
+[**The Missing Alert**](https://granthaldenbooks.com/team-training/) is a free, fictional SOC team exercise by Grant Halden. Present it one step at a time in a browser or use the three-page PDF. No signup is required.
+
+Ask each pair of analysts to write a two-sentence handoff. Swap notes without explaining them aloud. Can the next pair name the check, its owner, and the result that would change the decision? Compare answers before revealing the facilitator key.
+
 ### Continue with SOC Investigation Labs
 
 The optional paid lab bundles by **Grant Halden** provide additional evidence-based investigations, workbooks, hints, diagrams, and worked solutions.
