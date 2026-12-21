@@ -26,6 +26,10 @@ Two detection runs succeeded. An approved test grant appears in the source log. 
 
 Ask each pair of analysts to write a two-sentence handoff. Swap notes without explaining them aloud. Can the next pair name the check, its owner, and the result that would change the decision? Compare answers before revealing the facilitator key.
 
+### Investigate a transfer discrepancy
+
+[Would you block a transfer three times the approved size?](resources/network-casebook-transfer.md) Compare two sensor counters, repeated TCP sequence ranges, and the receiving service’s record. Write a shift handoff before opening the solution. This fictional exercise comes from *The Network Investigation Casebook* by Grant Halden.
+
 ### Continue with SOC Investigation Labs
 
 The optional paid lab bundles by **Grant Halden** provide additional evidence-based investigations, workbooks, hints, diagrams, and worked solutions.
