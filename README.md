@@ -18,6 +18,10 @@ A workstation makes regular outbound connections. Is the timing enough to justif
 - A worked solution to open **after** your final decision. Extract the ZIP and open `START-HERE.html`.
 - Original synthetic training records, with documented schemas and limitations; no real incident or customer data.
 
+### Test a handoff in five minutes
+
+[Try a handoff test for two analysts](resources/soc-shift-handoff.md). West support acknowledges an alert one minute before the deadline. Does the next shift still need to page the duty officer? Write a short note, swap roles and check both outcomes against the worked answer. All records are fictional.
+
 ### Run a 15-minute shift exercise
 
 Two detection runs succeeded. An approved test grant appears in the source log. The alert queue is empty. Would you sign off?
