@@ -4,9 +4,10 @@
 *24 Hands-On Hunts for Network Behavior, Covert Channels, Lateral Movement, and Exfiltration*<br>
 **Grant Halden**
 
-Status: **Companion resources available — First Edition, September 2026**
+Status: **Published — First Edition, September 2026**
 
-Amazon identifiers are pending publication assignment.
+- [Kindle edition](https://www.amazon.com/dp/B0HHYQJMJ2) — ASIN `B0HHYQJMJ2`
+- [Paperback edition](https://www.amazon.com/dp/B0HHYWRKB9) — ASIN `B0HHYWRKB9`
 
 ## Scope
 

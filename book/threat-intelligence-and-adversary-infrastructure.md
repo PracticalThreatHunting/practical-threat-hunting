@@ -4,11 +4,11 @@
 *24 Hands-On Hunts for the AI-Augmented SOC*<br>
 **Grant Halden**
 
-Status: **Publication setup in progress — First Edition, August 2026**
+Status: **Published — First Edition, August 2026**
 
 - Paperback ISBN: `9798194699377`
-- Kindle ASIN: pending KDP assignment
-- Paperback ASIN: pending KDP assignment
+- [Kindle edition](https://www.amazon.com/dp/B0HGCKRXP4) — ASIN `B0HGCKRXP4`
+- [Paperback edition](https://www.amazon.com/dp/B0HGCZ35RS) — ASIN `B0HGCZ35RS`
 
 ## Scope
 
