@@ -77,10 +77,10 @@ Status: **Published — First Edition, August 2026**
 **Practical Threat Hunting: Endpoint and Identity Threats**<br>
 *24 Hands-On Hunts for the AI-Augmented SOC*
 
-Status: **Scheduled for publication September 3, 2026 — Kindle pre-order live**
+Status: **Published — August 2026**
 
 - [Kindle edition](https://www.amazon.com/dp/B0HFLS6MVC) — ASIN `B0HFLS6MVC`
-- Paperback — release scheduled September 3, 2026 — ASIN `B0HFNDYLTJ`
+- [Paperback edition](https://www.amazon.com/dp/B0HFNDYLTJ) — ASIN `B0HFNDYLTJ`
 - Paperback ISBN: `9798193349570`
 - [Book 2 hunt implementations](hunts/book-02-endpoint-and-identity/README.md)
 - [Book 2 figures](assets/figures/README.md#book-2--endpoint-and-identity-threats)
@@ -108,11 +108,11 @@ Status: **Published — First Edition, August 2026**
 **Practical Threat Hunting: Threat Intelligence and Adversary Infrastructure**<br>
 *24 Hands-On Hunts for the AI-Augmented SOC*
 
-Status: **Publication setup in progress — First Edition, August 2026**
+Status: **Published — First Edition, August 2026**
 
 - Paperback ISBN: `9798194699377`
-- Kindle ASIN: pending KDP assignment
-- Paperback ASIN: pending KDP assignment
+- [Kindle edition](https://www.amazon.com/dp/B0HGCKRXP4) — ASIN `B0HGCKRXP4`
+- [Paperback edition](https://www.amazon.com/dp/B0HGCZ35RS) — ASIN `B0HGCZ35RS`
 - [Book 4 hunt index and reference patterns](hunts/book-04-threat-intelligence-and-infrastructure/README.md)
 - [Book 4 evidence-bound AI prompts](hunts/book-04-threat-intelligence-and-infrastructure/ai-prompts.md)
 - [Book 4 figures](assets/figures/README.md#book-4--threat-intelligence-and-adversary-infrastructure)
@@ -124,9 +124,10 @@ Status: **Publication setup in progress — First Edition, August 2026**
 **Practical Threat Hunting: Network Traffic and Command-and-Control**<br>
 *24 Hands-On Hunts for Network Behavior, Covert Channels, Lateral Movement, and Exfiltration*
 
-Status: **Companion resources available — First Edition, September 2026**
+Status: **Published — First Edition, September 2026**
 
-- Amazon identifiers: pending publication assignment
+- [Kindle edition](https://www.amazon.com/dp/B0HHYQJMJ2) — ASIN `B0HHYQJMJ2`
+- [Paperback edition](https://www.amazon.com/dp/B0HHYWRKB9) — ASIN `B0HHYWRKB9`
 - [Book 5 deterministic lab and all 24 SQL listings](hunts/book-05-network-traffic-and-command-control/README.md)
 - [Book 5 figures](assets/figures/README.md#book-5--network-traffic-and-command-and-control)
 - [Book 5 technical source notes](resources/book-05-source-notes.md)
@@ -138,7 +139,10 @@ Status: **Companion resources available — First Edition, September 2026**
 **Practical Threat Hunting: Detection Engineering and Detection-as-Code**<br>
 *24 Hands-On Builds with Sigma, KQL, SPL, Git, Testing, and CI/CD*
 
-Status: **Final draft companion — September 2026**
+Status: **Published — September 2026**
+
+- [Kindle edition](https://www.amazon.com/dp/B0HJC26PSF) — ASIN `B0HJC26PSF`
+- [Paperback edition](https://www.amazon.com/dp/B0HJBZ4PJF) — ASIN `B0HJBZ4PJF`
 
 - [Book 6 cumulative engineering lab](engineering/book-06-detection-as-code/README.md)
 - [Book 6 chapter guides](engineering/book-06-detection-as-code/docs/chapters/)
