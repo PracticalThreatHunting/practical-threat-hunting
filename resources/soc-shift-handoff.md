@@ -40,4 +40,4 @@ Give one point each for the exact alert, follow-up owner, deadline, condition, c
 
 </details>
 
-Grant Halden · [Try another free exercise with a worked handoff](https://granthaldenbooks.com/shift-handoff/)
+Grant Halden · [Try another free exercise with a worked handoff](https://granthaldenbooks.com/shift-handoff/?utm_source=github&utm_campaign=companion)
