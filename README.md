@@ -4,12 +4,12 @@ Official companion repository for the **Practical Threat Hunting** book series b
 
 The series combines durable threat-hunting methodology with an updateable implementation layer for endpoint, identity, cloud, SaaS, threat-intelligence, adversary-infrastructure, and AI-assisted investigations. The books explain how to reason through a hunt; this repository carries query examples, source notes, figures, errata, and platform-specific material that can change between print revisions.
 
-- Author website: https://granthaldenbooks.com
+- Author website: [granthaldenbooks.com](https://granthaldenbooks.com/?utm_source=github&utm_campaign=companion)
 - Author contact: granthalden.author@gmail.com
 
 ## Start here: a free SOC investigation
 
-**[Work the free pilot: The Beacon That Wasn’t](https://granthaldenbooks.com/labs/the-beacon-that-wasnt/)**
+**[Work the free pilot: The Beacon That Wasn’t](https://granthaldenbooks.com/labs/the-beacon-that-wasnt/?utm_source=github&utm_campaign=companion)**
 
 A workstation makes regular outbound connections. Is the timing enough to justify isolation? Work through three evidence releases, record your decisions, and decide when a focused request for help would change the investigation.
 
@@ -26,13 +26,13 @@ A workstation makes regular outbound connections. Is the timing enough to justif
 
 Two detection runs succeeded. An approved test grant appears in the source log. The alert queue is empty. Would you sign off?
 
-[**The Missing Alert**](https://granthaldenbooks.com/team-training/) is a free, fictional SOC team exercise by Grant Halden. Present it one step at a time in a browser or use the three-page PDF. No signup is required.
+[**The Missing Alert**](https://granthaldenbooks.com/team-training/?utm_source=github&utm_campaign=companion) is a free, fictional SOC team exercise by Grant Halden. Present it one step at a time in a browser or use the three-page PDF. No signup is required.
 
 Ask each pair of analysts to write a two-sentence handoff. Swap notes without explaining them aloud. Can the next pair name the check, its owner, and the result that would change the decision? Compare answers before revealing the facilitator key.
 
 ### Onboard a commercial SOC or MDR shift
 
-[The First 30 Days on the SOC Desk](https://granthaldenbooks.com/team-training/first-30-days/) includes a free schedule, facilitator agenda, 15-minute opening drill and printable review sheet. The three follow-on labs use Grant Halden’s paid Starter Internal Team license.
+[The First 30 Days on the SOC Desk](https://granthaldenbooks.com/team-training/first-30-days/?utm_source=github&utm_campaign=companion) includes a free schedule, facilitator agenda, 15-minute opening drill and printable review sheet. The three follow-on labs use Grant Halden’s paid Starter Internal Team license.
 
 For a no-cost review, use the first drill twice. Give a fresh reader only the original note and one minute to name the decision, supporting record and next owner. Rewrite one unclear sentence, repeat with a different reader and record where they still need a hint. Use fictional client names throughout.
 
@@ -52,9 +52,9 @@ The optional paid lab bundles by **Grant Halden** provide additional evidence-ba
 
 One-time USD prices before applicable tax. Team editions cover up to 10 learners plus one facilitator in one organization. Expanded includes Starter; Complete includes Expanded. Choose one bundle, rather than buying overlapping packages. The free pilot is separate from these paid labs.
 
-**[Compare the labs and choose an edition](https://granthaldenbooks.com/labs/)** — purchases and digital delivery are through Grant Halden’s Gumroad store.
+**[Compare the labs and choose an edition](https://granthaldenbooks.com/labs/?utm_source=github&utm_campaign=companion)** — purchases and digital delivery are through Grant Halden’s Gumroad store.
 
-Prefer a short read first? [When a pattern is not a verdict](https://granthaldenbooks.com/field-notes/when-a-pattern-is-not-a-verdict/) explores the reasoning behind the pilot. [Optional field notes by email](https://grant-halden.author-pages.com/mailing-list).
+Prefer a short read first? [When a pattern is not a verdict](https://granthaldenbooks.com/field-notes/when-a-pattern-is-not-a-verdict/?utm_source=github&utm_campaign=companion) explores the reasoning behind the pilot. [Optional field notes by email](https://grant-halden.author-pages.com/mailing-list).
 
 ## Books in the Series
 

@@ -17,7 +17,7 @@ Both counters include payload in packets that repeat earlier sequence ranges. Th
 
 ## Inspect the fictional records
 
-Use the [Network Investigation Casebook evidence package](https://granthaldenbooks.com/network-casebook/). Extract the ZIP, then open the `evidence/case-02` folder. Everything can be inspected offline.
+Use the [Network Investigation Casebook evidence package](https://granthaldenbooks.com/network-casebook/?utm_source=github&utm_campaign=companion). Extract the ZIP, then open the `evidence/case-02` folder. Everything can be inspected offline.
 
 * First compare the dashboard rows with the sender capture. Group the payload by TCP sequence range within that direction and session.
 * Next check the sensor map and sequence table. Keep a separate tally for observed payload and distinct sequence space.
