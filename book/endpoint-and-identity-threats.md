@@ -4,10 +4,10 @@
 *24 Hands-On Hunts for the AI-Augmented SOC*<br>
 **Grant Halden**
 
-Status: **Scheduled for publication September 3, 2026 — Kindle pre-order live**
+Status: **Published — August 2026**
 
 - [Kindle edition](https://www.amazon.com/dp/B0HFLS6MVC) — ASIN `B0HFLS6MVC`
-- Paperback — release scheduled September 3, 2026 — ASIN `B0HFNDYLTJ`
+- [Paperback edition](https://www.amazon.com/dp/B0HFNDYLTJ) — ASIN `B0HFNDYLTJ`
 - Paperback ISBN: `9798193349570`
 
 ## Scope
