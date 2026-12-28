@@ -95,7 +95,7 @@ Status: **Published — August 2026**
 Status: **Published — First Edition, August 2026**
 
 - [Kindle edition](https://www.amazon.com/dp/B0HFZHHHGR) — ASIN `B0HFZHHHGR`
-- [Paperback edition](https://www.amazon.com/dp/B0HFZGYX3X) — ASIN `B0HFZGYX3X`
+- [Paperback edition](https://www.amazon.com/dp/B0HFZGXY3X) — ASIN `B0HFZGXY3X`
 - Paperback ISBN: `9798193986522`
 - Amazon A+ content published August 21, 2026 and applied to two Book 3 ASINs
 - [Book 3 hunt index and reference queries](hunts/book-03-cloud-and-saas/README.md)
