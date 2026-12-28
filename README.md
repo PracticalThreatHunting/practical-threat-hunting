@@ -30,9 +30,12 @@ Two detection runs succeeded. An approved test grant appears in the source log. 
 
 Ask each pair of analysts to write a two-sentence handoff. Swap notes without explaining them aloud. Can the next pair name the check, its owner, and the result that would change the decision? Compare answers before revealing the facilitator key.
 
+- Testing the rule? [Detection Engineering · 24 hands-on builds](https://granthaldenbooks.com/books/detection-engineering?utm_source=github&utm_campaign=detection)
+- Running a recovery drill? [Tabletop Exercises · 12 scenarios](https://granthaldenbooks.com/books/cybersecurity-tabletop-exercises?utm_source=github&utm_campaign=tabletop)
+
 ### Onboard a commercial SOC or MDR shift
 
-[The First 30 Days on the SOC Desk](https://granthaldenbooks.com/team-training/first-30-days/?utm_source=github&utm_campaign=companion) includes a free schedule, facilitator agenda, 15-minute opening drill and printable review sheet. The three follow-on labs use Grant Halden’s paid Starter Internal Team license.
+[The First 30 Days on the SOC Desk](https://granthaldenbooks.com/team-training/first-30-days/?utm_source=github&utm_campaign=companion) includes a free schedule, facilitator agenda, 15-minute opening drill and printable review sheet. The three follow-on labs use Grant Halden’s paid [Starter Internal Team license · $99](https://granthaldenbooks.com/team-training/first-30-days?utm_source=github&utm_campaign=team#internal-team).
 
 For a no-cost review, use the first drill twice. Give a fresh reader only the original note and one minute to name the decision, supporting record and next owner. Rewrite one unclear sentence, repeat with a different reader and record where they still need a hint. Use fictional client names throughout.
 
