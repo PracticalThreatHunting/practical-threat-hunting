@@ -35,7 +35,7 @@ identifiers:
     value: "https://www.amazon.com/dp/B0HFZHHHGR"
     description: "Book 3 Kindle edition"
   - type: url
-    value: "https://www.amazon.com/dp/B0HFZGYX3X"
+    value: "https://www.amazon.com/dp/B0HFZGXY3X"
     description: "Book 3 paperback edition"
   - type: other
     value: "ISBN 9798194699377"
