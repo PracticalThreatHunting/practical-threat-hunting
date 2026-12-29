@@ -43,4 +43,6 @@ Corrections: use the series issue templates and include the book chapter, detect
 
 ## Reproduce the edition experiments
 
+Would you approve the quieter rule? In the [synthetic comparison](docs/evidence/tuning.json), the broad exception drops 30 of 60 expected positives. The exact exception keeps all 60. [See Grant Halden’s worked example and chapter list.](https://granthaldenbooks.com/books/detection-engineering?utm_source=github&utm_campaign=detection)
+
 Run `python tooling/tuning.py` for the Chapter 14 protected-positive comparison and `python tooling/pair_profile.py` for the Chapter 16 pair-cardinality profile. Recorded edition observations are in `docs/evidence/tuning.json` and `docs/evidence/pair-profile.json`; reruns write to `build/`. Timing values vary by host. These scripts make no native performance or production prevalence claim.
