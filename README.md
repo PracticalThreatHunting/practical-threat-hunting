@@ -35,7 +35,9 @@ Ask each pair of analysts to write a two-sentence handoff. Swap notes without ex
 
 ### Onboard a commercial SOC or MDR shift
 
-[The First 30 Days on the SOC Desk](https://granthaldenbooks.com/team-training/first-30-days/?utm_source=github&utm_campaign=companion) includes a free schedule, facilitator agenda, 15-minute opening drill and printable review sheet. The three follow-on labs use Grant Halden’s paid [Starter Internal Team license · $99](https://granthaldenbooks.com/team-training/first-30-days?utm_source=github&utm_campaign=team#internal-team).
+[The First 30 Days on the SOC Desk](https://granthaldenbooks.com/team-training/first-30-days/?utm_source=github&utm_campaign=companion) includes a free schedule, facilitator agenda, 15-minute opening drill and printable review sheet.
+
+For the three optional follow-on labs, [preview Grant Halden’s $99 Starter Internal Team dashboard](https://granthaldenbooks.com/team-training/first-30-days?utm_source=github&utm_campaign=team#license). Share nine packets in stages, score five criteria and export a private coaching report for each analyst. For example, when a handoff says a file ran, ask which record shows execution and which shows only a download.
 
 For a no-cost review, use the first drill twice. Give a fresh reader only the original note and one minute to name the decision, supporting record and next owner. Rewrite one unclear sentence, repeat with a different reader and record where they still need a hint. Use fictional client names throughout.
 
@@ -45,7 +47,7 @@ For a no-cost review, use the first drill twice. Give a fresh reader only the or
 
 ### Continue with SOC Investigation Labs
 
-The optional paid lab bundles by **Grant Halden** provide additional evidence-based investigations, workbooks, hints, diagrams, and worked solutions.
+In **Grant Halden’s** paid labs, individual learners record a decision at each stage, test it against one changed fact and compare their work with the evidence board and worked answer. Internal Team adds an offline facilitator dashboard, staged learner packets and individual coaching reports.
 
 | Bundle | Labs | Individual | Team |
 | --- | ---: | ---: | ---: |
@@ -53,7 +55,7 @@ The optional paid lab bundles by **Grant Halden** provide additional evidence-ba
 | Expanded | 6 | $49 | $179 |
 | Complete | 12 | $79 | $299 |
 
-One-time USD prices before applicable tax. Team editions cover up to 10 learners plus one facilitator in one organization. Expanded includes Starter; Complete includes Expanded. Choose one bundle, rather than buying overlapping packages. The free pilot is separate from these paid labs.
+One-time USD prices before applicable tax. Each team license covers up to 10 named learners and one facilitator in one organization. Expanded includes Starter. Complete includes Expanded. Choose one bundle to avoid paying twice for the same cases. The free pilot is separate from these paid labs.
 
 **[Compare the labs and choose an edition](https://granthaldenbooks.com/labs/?utm_source=github&utm_campaign=companion)** — purchases and digital delivery are through Grant Halden’s Gumroad store.
 
