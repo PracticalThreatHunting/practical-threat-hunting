@@ -5,7 +5,7 @@ Grant Halden · Practical Threat Hunting, Book 6.
 Status: **Published — September 2026**
 
 - [Kindle edition](https://www.amazon.com/dp/B0HJC26PSF) — ASIN `B0HJC26PSF`
-- [Paperback edition](https://www.amazon.com/dp/B0HJBZ4PJF) — ASIN `B0HJBZ4PJF`
+- Paperback temporarily unavailable while the print edition is corrected.
 
 [Start the cumulative lab](../engineering/book-06-detection-as-code/README.md). [Chapter guides](../engineering/book-06-detection-as-code/docs/chapters/). [Evidence](../engineering/book-06-detection-as-code/docs/evidence/README.md).
 
